@@ -1,123 +1,57 @@
 ---
 layout: default
+title: About
 ---
 
-Text can be **bold**, _italic_, or ~~strikethrough~~.
+# Armando Bañuelos
 
-[Link to another page](./another-page.html).
+Full-stack software engineer, mostly in Python, TypeScript and data pipelines. I care about tech that does social good, and I like teaching what I learn.
 
-There should be whitespace between paragraphs.
+{% if site.posts.size > 0 %}
+## Writing
 
-There should be whitespace between paragraphs. We recommend including a README, or a file with information about your project.
+<ul class="posts">
+{% for post in site.posts limit: 5 %}
+  <li><time>{{ post.date | date: '%Y-%m-%d' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
 
-# Header 1
+[all posts →](/blog/)
+{% endif %}
 
-This is a normal paragraph following a header. GitHub is a code hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere.
+## Projects
 
-## Header 2
+### Cascarita
+Analytics for recreational sports: game records, team metrics and scheduling.
+<span class="stack">React + TypeScript · Node.js · Sequelize · AWS RDS (MySQL) · Elastic Beanstalk</span>
 
-> This is a blockquote following a header.
->
-> When something is important enough, you do it even if the odds are not in your favor.
+### Pife
+An Android app that turns music practice into a game, [built at Stanford](https://hci.stanford.edu/courses/cs194h/2019/wi/projects/Pife/).
+<span class="stack">Java (Android) · Firebase</span>
 
-### Header 3
+## Teaching
 
-```js
-// Javascript code with syntax highlighting.
-var fun = function lang(l) {
-  dateformat.i18n = require('./lang/' + l)
-  return true;
-}
-```
+### Uplimit <span class="muted">2023-07 → present</span>
+I co-teach [Kubernetes: Managing Containers at Scale](https://uplimit.com/course/kubernetes-managing-containers-at-scale), an intro to deploying, networking, scaling and securing services on Kubernetes.
 
-```ruby
-# Ruby code with syntax highlighting
-GitHubPages::Dependencies.gems.each do |gem, version|
-  s.add_dependency(gem, "= #{version}")
-end
-```
+### Stanford AI Professional Program <span class="muted">2019-09 → present</span>
+I build course autograders, containerize student dev environments and facilitate cohorts for the [Stanford AI Professional Program](https://online.stanford.edu/programs/artificial-intelligence-professional-program). Courses:
+[CS221](https://stanford-cs221.github.io/autumn2023/),
+[CS224N](https://web.stanford.edu/class/cs224n/),
+[CS224W](https://web.stanford.edu/class/cs224w/),
+[CS229](https://cs229.stanford.edu/),
+[CS234](https://web.stanford.edu/class/cs234/),
+[CS236](https://deepgenerativemodels.github.io/),
+[CS330](https://cs330.stanford.edu/).
 
-#### Header 4
+## Education
 
-*   This is an unordered list following a header.
-*   This is an unordered list following a header.
-*   This is an unordered list following a header.
+B.S., Stanford University, 2015–2019
 
-##### Header 5
+## Off the clock
 
-1.  This is an ordered list following a header.
-2.  This is an ordered list following a header.
-3.  This is an ordered list following a header.
+I mix, master and produce music with friends as [A Poor Service](https://open.spotify.com/artist/2EJwdl0SBc4l3TfmoWmTkD). Music videos: [one](https://www.youtube.com/watch?v=9sZtO7fsDFc), [two](https://www.youtube.com/watch?v=TZJKkMlGnMA).
 
-###### Header 6
+I'm also a dog dad to Simba.
 
-| head1        | head two          | three |
-|:-------------|:------------------|:------|
-| ok           | good swedish fish | nice  |
-| out of stock | good and plenty   | nice  |
-| ok           | good `oreos`      | hmm   |
-| ok           | good `zoute` drop | yumm  |
-
-### There's a horizontal rule below this.
-
-* * *
-
-### Here is an unordered list:
-
-*   Item foo
-*   Item bar
-*   Item baz
-*   Item zip
-
-### And an ordered list:
-
-1.  Item one
-1.  Item two
-1.  Item three
-1.  Item four
-
-### And a nested list:
-
-- level 1 item
-  - level 2 item
-  - level 2 item
-    - level 3 item
-    - level 3 item
-- level 1 item
-  - level 2 item
-  - level 2 item
-  - level 2 item
-- level 1 item
-  - level 2 item
-  - level 2 item
-- level 1 item
-
-### Small image
-
-![Octocat](https://github.githubassets.com/images/icons/emoji/octocat.png)
-
-### Large image
-
-![Branching](https://guides.github.com/activities/hello-world/branching.png)
-
-
-### Definition lists can be used with HTML syntax.
-
-<dl>
-<dt>Name</dt>
-<dd>Godzilla</dd>
-<dt>Born</dt>
-<dd>1952</dd>
-<dt>Birthplace</dt>
-<dd>Japan</dd>
-<dt>Color</dt>
-<dd>Green</dd>
-</dl>
-
-```
-Long, single-line code blocks should not wrap. They should horizontally scroll if they are too long. This line should be long enough to demonstrate this.
-```
-
-```
-The final element.
-```
+![Simba the dog](/assets/img/simba.png){: width="360" }

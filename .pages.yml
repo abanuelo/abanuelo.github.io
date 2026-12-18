@@ -1,0 +1,27 @@
+# Editor config for https://pagescms.org (sign in with GitHub, open this repo).
+media:
+  input: assets/img/posts
+  output: /assets/img/posts
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: image, label: Cover image, type: image }
+      - { name: body, label: Body, type: rich-text }
+  - name: drafts
+    label: Drafts
+    type: collection
+    path: _drafts
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: image, label: Cover image, type: image }
+      - { name: body, label: Body, type: rich-text }

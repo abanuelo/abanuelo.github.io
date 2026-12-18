@@ -1,7 +1,23 @@
 title: Armando Bañuelos
-logo: /assets/img/logo.png
-description: Portfolio Site
-theme: jekyll-theme-minimal
-remote_theme: pages-themes/minimal@v0.2.0
+description: Full-stack software engineer. Writing about code, data, and teaching.
+url: https://abanuelo.github.io
+author: Armando Bañuelos
+github: abanuelo
+linkedin: armando-banuelos
+
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
